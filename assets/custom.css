@@ -1,0 +1,94 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Dash 4.0 Dropdown — Dark Theme
+   Dash 4 uses fully hashed class names so we target the actual HTML
+   elements by tag + attribute patterns inside our wrapper class.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* The outer wrapper div Dash renders for every Dropdown */
+.dash-dropdown-dark {
+    background-color: #334155 !important;
+    border-radius: 8px !important;
+}
+
+/* Every div/input inside the dropdown wrapper */
+.dash-dropdown-dark div {
+    background-color: #334155 !important;
+    color: #f1f5f9 !important;
+    border-color: #475569 !important;
+}
+
+/* The open menu panel — needs darker bg to stand out */
+.dash-dropdown-dark div[class*="menu"] div,
+.dash-dropdown-dark div[id$="listbox"] div,
+.dash-dropdown-dark div[id$="listbox"] {
+    background-color: #1e293b !important;
+    color: #f1f5f9 !important;
+}
+
+/* Hovered / focused option */
+.dash-dropdown-dark div[class*="option"]:hover,
+.dash-dropdown-dark div[class*="option"]:focus,
+.dash-dropdown-dark div[aria-selected="false"]:hover {
+    background-color: #334155 !important;
+    color: #f1f5f9 !important;
+}
+
+/* Selected option */
+.dash-dropdown-dark div[aria-selected="true"] {
+    background-color: #4338ca !important;
+    color: #ffffff !important;
+}
+
+/* Input text while typing */
+.dash-dropdown-dark input {
+    color: #f1f5f9 !important;
+    caret-color: #f1f5f9 !important;
+}
+
+/* Placeholder */
+.dash-dropdown-dark input::placeholder {
+    color: #94a3b8 !important;
+}
+
+/* SVG icons (arrow, clear X) */
+.dash-dropdown-dark svg {
+    fill: #94a3b8 !important;
+    color: #94a3b8 !important;
+}
+
+/* Multi-select pill tags */
+.dash-dropdown-dark span {
+    color: #f1f5f9 !important;
+}
+
+/* Separator line */
+.dash-dropdown-dark span[aria-hidden="true"] {
+    background-color: #475569 !important;
+}
+
+/* ── Global: the portal menu Dash 4 renders outside the component ────────
+   Dash 4 renders the open dropdown list in a portal div at the body root,
+   outside .dash-dropdown-dark, so we also need a global rule.          */
+
+div[class*="dash-dropdown"] div[role="listbox"],
+div[id$="listbox"] {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5) !important;
+}
+
+div[id$="listbox"] div {
+    background-color: #1e293b !important;
+    color: #f1f5f9 !important;
+}
+
+div[id$="listbox"] div:hover,
+div[id$="listbox"] div[aria-selected="false"]:hover {
+    background-color: #334155 !important;
+}
+
+div[id$="listbox"] div[aria-selected="true"] {
+    background-color: #4338ca !important;
+    color: #ffffff !important;
+}
